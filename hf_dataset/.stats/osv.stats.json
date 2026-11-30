@@ -1,118 +1,118 @@
 {
-  "totalTriples": 8174449,
-  "uniqueSubjects": 547423,
-  "uniqueObjects": 827841,
+  "totalTriples": 9907227,
+  "uniqueSubjects": 607393,
+  "uniqueObjects": 910443,
   "uniquePredicates": 10,
   "bySource": [
     {
       "source": "osv",
-      "count": 8174449
+      "count": 9907227
     }
   ],
   "topPredicates": [
     {
       "predicate": "affects-package",
-      "count": 3511478
+      "count": 4244585
     },
     {
       "predicate": "fixed-in",
-      "count": 1062535
+      "count": 1558175
     },
     {
       "predicate": "ecosystem",
-      "count": 973959
-    },
-    {
-      "predicate": "rdf:type",
-      "count": 584608
-    },
-    {
-      "predicate": "date-published",
-      "count": 584608
+      "count": 1156784
     },
     {
       "predicate": "date-modified",
-      "count": 584608
+      "count": 649238
+    },
+    {
+      "predicate": "rdf:type",
+      "count": 649238
+    },
+    {
+      "predicate": "date-published",
+      "count": 649238
     },
     {
       "predicate": "summary",
-      "count": 416481
+      "count": 452719
     },
     {
       "predicate": "cvss-vector",
-      "count": 309879
+      "count": 372279
     },
     {
       "predicate": "related-weakness",
-      "count": 84680
+      "count": 107188
     },
     {
       "predicate": "related-cve",
-      "count": 61613
+      "count": 67783
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "OSVulnerability",
-      "count": 584608
+      "count": 649238
     },
     {
       "entity": "npm",
-      "count": 229266
+      "count": 233575
     },
     {
       "entity": "2025-11-11",
-      "count": 154656
+      "count": 154660
     },
     {
       "entity": "2025-11-12",
-      "count": 94030
+      "count": 93946
     },
     {
-      "entity": "2025-08-14",
-      "count": 68429
-    },
-    {
-      "entity": "Linux/Kernel",
-      "count": 61658
+      "entity": "2026-11-24",
+      "count": 75121
     },
     {
       "entity": "Linux",
-      "count": 61658
+      "count": 70460
     },
     {
-      "entity": "2026-08-12",
-      "count": 56065
+      "entity": "Linux/Kernel",
+      "count": 70460
+    },
+    {
+      "entity": "2025-08-14",
+      "count": 68427
     },
     {
       "entity": "Debian:14",
-      "count": 52074
+      "count": 62500
+    },
+    {
+      "entity": "2026-10-28",
+      "count": 62309
     },
     {
       "entity": "Debian:13",
-      "count": 51294
+      "count": 61151
     },
     {
       "entity": "Debian:12",
-      "count": 49028
+      "count": 58474
     },
     {
       "entity": "medium",
-      "count": 48849
-    },
-    {
-      "entity": "2026-09-01",
-      "count": 43249
+      "count": 48683
     },
     {
       "entity": "Ubuntu:16.04:LTS",
-      "count": 38381
+      "count": 42543
     },
     {
-      "entity": "Ubuntu:18.04:LTS",
-      "count": 35498
+      "entity": "Ubuntu:22.04:LTS",
+      "count": 40543
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:09Z"
+  "generatedAt": "2026-11-30T18:14:56Z"
 }

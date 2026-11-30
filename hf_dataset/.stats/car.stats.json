@@ -15,11 +15,11 @@
       "count": 194
     },
     {
-      "predicate": "detects-technique",
+      "predicate": "coverage-level",
       "count": 159
     },
     {
-      "predicate": "coverage-level",
+      "predicate": "detects-technique",
       "count": 159
     },
     {
@@ -51,11 +51,11 @@
       "count": 102
     },
     {
-      "predicate": "rdf:type",
+      "predicate": "submission-date",
       "count": 102
     },
     {
-      "predicate": "submission-date",
+      "predicate": "rdf:type",
       "count": 102
     },
     {
@@ -121,10 +121,10 @@
       "count": 25
     },
     {
-      "entity": "CAR-2013-03-001",
+      "entity": "CAR-2020-05-003",
       "count": 24
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:01Z"
+  "generatedAt": "2026-11-30T18:14:51Z"
 }
