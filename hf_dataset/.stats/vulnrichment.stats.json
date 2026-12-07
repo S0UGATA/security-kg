@@ -1,126 +1,126 @@
 {
-  "totalTriples": 1758866,
-  "uniqueSubjects": 182167,
-  "uniqueObjects": 27581,
+  "totalTriples": 2186453,
+  "uniqueSubjects": 232256,
+  "uniqueObjects": 27885,
   "uniquePredicates": 12,
   "bySource": [
     {
       "source": "vulnrichment",
-      "count": 1758866
+      "count": 2186453
     }
   ],
   "topPredicates": [
     {
-      "predicate": "ssvc-exploitation",
-      "count": 182174
-    },
-    {
-      "predicate": "ssvc-automatable",
-      "count": 182174
-    },
-    {
-      "predicate": "ssvc-technical-impact",
-      "count": 182174
-    },
-    {
-      "predicate": "state",
-      "count": 182167
-    },
-    {
-      "predicate": "assigner",
-      "count": 182167
-    },
-    {
       "predicate": "rdf:type",
-      "count": 182167
+      "count": 232256
     },
     {
       "predicate": "date-updated",
-      "count": 182167
+      "count": 232256
+    },
+    {
+      "predicate": "state",
+      "count": 232256
+    },
+    {
+      "predicate": "assigner",
+      "count": 232256
+    },
+    {
+      "predicate": "ssvc-technical-impact",
+      "count": 232254
+    },
+    {
+      "predicate": "ssvc-exploitation",
+      "count": 232254
+    },
+    {
+      "predicate": "ssvc-automatable",
+      "count": 232254
     },
     {
       "predicate": "date-published",
-      "count": 182061
+      "count": 232150
     },
     {
       "predicate": "adp-affects-cpe",
-      "count": 177885
-    },
-    {
-      "predicate": "adp-cvss-severity",
-      "count": 42315
+      "count": 180673
     },
     {
       "predicate": "adp-cvss-base-score",
-      "count": 42315
+      "count": 49921
+    },
+    {
+      "predicate": "adp-cvss-severity",
+      "count": 49921
     },
     {
       "predicate": "adp-related-weakness",
-      "count": 39100
+      "count": 48002
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "Vulnerability",
-      "count": 182167
+      "count": 232256
     },
     {
       "entity": "PUBLISHED",
-      "count": 182167
+      "count": 232256
     },
     {
       "entity": "partial",
-      "count": 119520
+      "count": 151805
     },
     {
       "entity": "total",
-      "count": 62654
+      "count": 80449
+    },
+    {
+      "entity": "yes",
+      "count": 53269
     },
     {
       "entity": "CVE-2024-20399",
       "count": 51537
     },
     {
-      "entity": "yes",
-      "count": 42297
-    },
-    {
       "entity": "poc",
-      "count": 41729
+      "count": 49499
     },
     {
       "entity": "mitre",
-      "count": 22258
-    },
-    {
-      "entity": "MEDIUM",
-      "count": 17873
-    },
-    {
-      "entity": "Patchstack",
-      "count": 17270
+      "count": 23578
     },
     {
       "entity": "GitHub_M",
-      "count": 16966
+      "count": 21609
+    },
+    {
+      "entity": "MEDIUM",
+      "count": 21039
+    },
+    {
+      "entity": "Patchstack",
+      "count": 20041
     },
     {
       "entity": "HIGH",
-      "count": 16549
+      "count": 19684
     },
     {
       "entity": "VulDB",
-      "count": 14703
+      "count": 17420
+    },
+    {
+      "entity": "VulnCheck",
+      "count": 13893
     },
     {
       "entity": "Wordfence",
-      "count": 10857
-    },
-    {
-      "entity": "CVE-2024-20481",
-      "count": 7951
+      "count": 12588
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:07Z"
+  "generatedAt": "2026-12-07T18:23:11Z"
 }

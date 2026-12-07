@@ -15,7 +15,15 @@
       "count": 3948
     },
     {
-      "predicate": "rdf:type",
+      "predicate": "author",
+      "count": 3302
+    },
+    {
+      "predicate": "description",
+      "count": 3302
+    },
+    {
+      "predicate": "date",
       "count": 3302
     },
     {
@@ -31,15 +39,7 @@
       "count": 3302
     },
     {
-      "predicate": "description",
-      "count": 3302
-    },
-    {
-      "predicate": "date",
-      "count": 3302
-    },
-    {
-      "predicate": "author",
+      "predicate": "rdf:type",
       "count": 3302
     },
     {
@@ -118,5 +118,5 @@
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:07Z"
+  "generatedAt": "2026-12-07T18:23:11Z"
 }
