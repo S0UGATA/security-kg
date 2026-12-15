@@ -35,11 +35,15 @@
       "count": 1212
     },
     {
-      "predicate": "name",
+      "predicate": "description",
       "count": 944
     },
     {
-      "predicate": "rdf:type",
+      "predicate": "status",
+      "count": 944
+    },
+    {
+      "predicate": "name",
       "count": 944
     },
     {
@@ -47,11 +51,7 @@
       "count": 944
     },
     {
-      "predicate": "description",
-      "count": 944
-    },
-    {
-      "predicate": "status",
+      "predicate": "rdf:type",
       "count": 944
     },
     {
@@ -142,5 +142,5 @@
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:06Z"
+  "generatedAt": "2026-12-15T00:23:16Z"
 }

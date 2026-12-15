@@ -1,118 +1,118 @@
 {
-  "totalTriples": 411723,
-  "uniqueSubjects": 35514,
-  "uniqueObjects": 172890,
+  "totalTriples": 450476,
+  "uniqueSubjects": 38613,
+  "uniqueObjects": 186436,
   "uniquePredicates": 10,
   "bySource": [
     {
       "source": "ghsa",
-      "count": 411723
+      "count": 450476
     }
   ],
   "topPredicates": [
     {
       "predicate": "affects-package",
-      "count": 65843
+      "count": 72494
     },
     {
       "predicate": "fixed-in",
-      "count": 57947
+      "count": 64153
     },
     {
       "predicate": "related-weakness",
-      "count": 41521
+      "count": 45860
     },
     {
       "predicate": "cvss-vector",
-      "count": 37742
-    },
-    {
-      "predicate": "date-published",
-      "count": 35514
+      "count": 41162
     },
     {
       "predicate": "date-modified",
-      "count": 35514
+      "count": 38613
     },
     {
-      "predicate": "severity",
-      "count": 35514
-    },
-    {
-      "predicate": "summary",
-      "count": 35514
+      "predicate": "date-published",
+      "count": 38613
     },
     {
       "predicate": "rdf:type",
-      "count": 35514
+      "count": 38613
+    },
+    {
+      "predicate": "summary",
+      "count": 38613
+    },
+    {
+      "predicate": "severity",
+      "count": 38613
     },
     {
       "predicate": "related-cve",
-      "count": 31100
+      "count": 33742
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "SecurityAdvisory",
-      "count": 35514
+      "count": 38613
     },
     {
       "entity": "MODERATE",
-      "count": 15446
+      "count": 16692
     },
     {
       "entity": "HIGH",
-      "count": 12780
+      "count": 14085
     },
     {
       "entity": "CWE-79",
-      "count": 4823
+      "count": 5016
     },
     {
       "entity": "CRITICAL",
-      "count": 4683
+      "count": 4990
     },
     {
       "entity": "LOW",
-      "count": 2605
-    },
-    {
-      "entity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "count": 2195
+      "count": 2846
     },
     {
       "entity": "CWE-22",
-      "count": 2071
+      "count": 2278
+    },
+    {
+      "entity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "count": 2269
     },
     {
       "entity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "count": 1746
+      "count": 2042
+    },
+    {
+      "entity": "CWE-200",
+      "count": 1696
+    },
+    {
+      "entity": "CWE-400",
+      "count": 1657
+    },
+    {
+      "entity": "CWE-20",
+      "count": 1612
     },
     {
       "entity": "Packagist/magento/community-edition",
       "count": 1563
     },
     {
-      "entity": "CWE-200",
-      "count": 1563
-    },
-    {
-      "entity": "CWE-20",
-      "count": 1508
-    },
-    {
-      "entity": "CWE-400",
-      "count": 1407
+      "entity": "CWE-863",
+      "count": 1383
     },
     {
       "entity": "PyPI/tensorflow",
       "count": 1324
-    },
-    {
-      "entity": "Packagist/moodle/moodle",
-      "count": 1322
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:07Z"
+  "generatedAt": "2026-12-15T00:23:16Z"
 }
