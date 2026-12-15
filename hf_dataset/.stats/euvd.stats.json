@@ -1,32 +1,32 @@
 {
-  "totalTriples": 5163,
-  "uniqueSubjects": 1721,
-  "uniqueObjects": 2193,
+  "totalTriples": 5616,
+  "uniqueSubjects": 1872,
+  "uniqueObjects": 2395,
   "uniquePredicates": 3,
   "bySource": [
     {
       "source": "euvd",
-      "count": 5163
+      "count": 5616
     }
   ],
   "topPredicates": [
     {
       "predicate": "date-published",
-      "count": 1721
+      "count": 1872
     },
     {
       "predicate": "rdf:type",
-      "count": 1721
+      "count": 1872
     },
     {
       "predicate": "related-cve",
-      "count": 1721
+      "count": 1872
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "EUVulnerability",
-      "count": 1721
+      "count": 1872
     },
     {
       "entity": "2021-11-03",
@@ -53,16 +53,16 @@
       "count": 32
     },
     {
+      "entity": "2026-11-23",
+      "count": 25
+    },
+    {
       "entity": "2022-05-23",
       "count": 21
     },
     {
       "entity": "2022-05-24",
       "count": 20
-    },
-    {
-      "entity": "2022-02-10",
-      "count": 15
     },
     {
       "entity": "2022-03-15",
@@ -73,18 +73,18 @@
       "count": 15
     },
     {
-      "entity": "2022-01-18",
-      "count": 13
+      "entity": "2022-02-10",
+      "count": 15
     },
     {
       "entity": "2021-12-10",
       "count": 13
     },
     {
-      "entity": "2022-09-08",
-      "count": 11
+      "entity": "2022-01-18",
+      "count": 13
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:08Z"
+  "generatedAt": "2026-12-15T00:23:17Z"
 }
