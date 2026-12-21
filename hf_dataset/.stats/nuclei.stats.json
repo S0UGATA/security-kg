@@ -1,114 +1,114 @@
 {
-  "totalTriples": 101442,
-  "uniqueSubjects": 13111,
-  "uniqueObjects": 47115,
+  "totalTriples": 111800,
+  "uniqueSubjects": 14285,
+  "uniqueObjects": 52572,
   "uniquePredicates": 9,
   "bySource": [
     {
       "source": "nuclei",
-      "count": 101442
+      "count": 111800
     }
   ],
   "topPredicates": [
     {
       "predicate": "url",
-      "count": 24838
-    },
-    {
-      "predicate": "name",
-      "count": 13111
+      "count": 27973
     },
     {
       "predicate": "author",
-      "count": 13111
+      "count": 14285
     },
     {
-      "predicate": "rdf:type",
-      "count": 13111
+      "predicate": "name",
+      "count": 14285
     },
     {
       "predicate": "severity",
-      "count": 13111
+      "count": 14285
+    },
+    {
+      "predicate": "rdf:type",
+      "count": 14285
     },
     {
       "predicate": "description",
-      "count": 11562
+      "count": 12714
     },
     {
       "predicate": "cvss-vector",
-      "count": 6744
+      "count": 7431
     },
     {
       "predicate": "cvss-base-score",
-      "count": 5853
+      "count": 6539
     },
     {
       "predicate": "related-weakness",
-      "count": 1
+      "count": 3
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "NucleiTemplate",
-      "count": 13111
+      "count": 14285
     },
     {
       "entity": "info",
-      "count": 5044
+      "count": 5423
     },
     {
       "entity": "high",
-      "count": 2821
+      "count": 3150
     },
     {
       "entity": "medium",
-      "count": 2770
+      "count": 2934
     },
     {
       "entity": "critical",
-      "count": 1922
+      "count": 2218
     },
     {
       "entity": "9.8",
-      "count": 1202
+      "count": 1387
     },
     {
       "entity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "count": 1103
+      "count": 1288
     },
     {
       "entity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
       "count": 912
     },
     {
-      "entity": "6.1",
-      "count": 872
-    },
-    {
-      "entity": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
-      "count": 846
+      "entity": "rxerium",
+      "count": 912
     },
     {
       "entity": "7.5",
-      "count": 806
+      "count": 898
+    },
+    {
+      "entity": "6.1",
+      "count": 894
+    },
+    {
+      "entity": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "count": 849
     },
     {
       "entity": "DhiyaneshDK",
-      "count": 793
+      "count": 794
     },
     {
       "entity": "dwisiswant0",
       "count": 752
     },
     {
-      "entity": "princechaddha",
-      "count": 731
-    },
-    {
       "entity": "pussycat0x",
-      "count": 716
+      "count": 751
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:08Z"
+  "generatedAt": "2026-12-21T14:10:58Z"
 }

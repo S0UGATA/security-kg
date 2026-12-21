@@ -1,130 +1,130 @@
 {
-  "totalTriples": 4278246,
-  "uniqueSubjects": 372478,
-  "uniqueObjects": 1047213,
+  "totalTriples": 5223729,
+  "uniqueSubjects": 431311,
+  "uniqueObjects": 1229167,
   "uniquePredicates": 13,
   "bySource": [
     {
       "source": "cve",
-      "count": 4278246
+      "count": 5223729
     }
   ],
   "topPredicates": [
     {
-      "predicate": "product",
-      "count": 600673
-    },
-    {
       "predicate": "vendor",
-      "count": 600645
+      "count": 745353
     },
     {
-      "predicate": "assigner",
-      "count": 372478
-    },
-    {
-      "predicate": "state",
-      "count": 372478
-    },
-    {
-      "predicate": "date-published",
-      "count": 372478
+      "predicate": "product",
+      "count": 745337
     },
     {
       "predicate": "rdf:type",
-      "count": 372478
+      "count": 431311
+    },
+    {
+      "predicate": "date-published",
+      "count": 431311
+    },
+    {
+      "predicate": "assigner",
+      "count": 431311
     },
     {
       "predicate": "date-updated",
-      "count": 372478
+      "count": 431311
+    },
+    {
+      "predicate": "state",
+      "count": 431311
     },
     {
       "predicate": "description",
-      "count": 360193
-    },
-    {
-      "predicate": "cvss-base-score",
-      "count": 199298
+      "count": 412616
     },
     {
       "predicate": "cvss-severity",
-      "count": 199298
+      "count": 261738
+    },
+    {
+      "predicate": "cvss-base-score",
+      "count": 261738
     },
     {
       "predicate": "platform",
-      "count": 176689
+      "count": 250250
     },
     {
       "predicate": "related-weakness",
-      "count": 174677
+      "count": 228478
     },
     {
       "predicate": "affects-cpe",
-      "count": 104383
+      "count": 161664
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "Vulnerability",
-      "count": 372478
+      "count": 431311
     },
     {
       "entity": "PUBLISHED",
-      "count": 372478
+      "count": 431311
     },
     {
       "entity": "Microsoft",
-      "count": 119758
-    },
-    {
-      "entity": "mitre",
-      "count": 114872
-    },
-    {
-      "entity": "MEDIUM",
-      "count": 94102
+      "count": 165182
     },
     {
       "entity": "x64-based Systems",
-      "count": 92394
+      "count": 133279
+    },
+    {
+      "entity": "MEDIUM",
+      "count": 122792
+    },
+    {
+      "entity": "mitre",
+      "count": 115694
     },
     {
       "entity": "Linux",
-      "count": 81210
+      "count": 110463
     },
     {
       "entity": "HIGH",
-      "count": 76015
-    },
-    {
-      "entity": "32-bit Systems",
-      "count": 30325
-    },
-    {
-      "entity": "CWE-79",
-      "count": 26317
-    },
-    {
-      "entity": "ARM64-based Systems",
-      "count": 25912
+      "count": 100718
     },
     {
       "entity": "Red Hat",
-      "count": 22848
+      "count": 45282
+    },
+    {
+      "entity": "ARM64-based Systems",
+      "count": 41546
+    },
+    {
+      "entity": "32-bit Systems",
+      "count": 40071
+    },
+    {
+      "entity": "CWE-79",
+      "count": 31372
     },
     {
       "entity": "GitHub_M",
-      "count": 19372
+      "count": 23866
+    },
+    {
+      "entity": "CRITICAL",
+      "count": 21735
     },
     {
       "entity": "Patchstack",
-      "count": 17959
-    },
-    {
-      "entity": "Siemens",
-      "count": 17773
+      "count": 21118
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:06Z"
+  "generatedAt": "2026-12-21T14:10:57Z"
 }
