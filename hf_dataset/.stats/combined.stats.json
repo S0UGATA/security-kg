@@ -1,48 +1,48 @@
 {
-  "totalTriples": 30305065,
-  "uniqueSubjects": 2781325,
-  "uniqueObjects": 5142253,
+  "totalTriples": 35396047,
+  "uniqueSubjects": 2966734,
+  "uniqueObjects": 5547827,
   "uniquePredicates": 128,
   "bySource": [
     {
       "source": "cpe",
-      "count": 14088016
+      "count": 14603254
     },
     {
       "source": "osv",
-      "count": 8174449
+      "count": 11024161
     },
     {
       "source": "cve",
-      "count": 4278246
+      "count": 5272733
     },
     {
       "source": "vulnrichment",
-      "count": 1758866
+      "count": 2296364
     },
     {
       "source": "epss",
-      "count": 744648
+      "count": 870362
     },
     {
       "source": "ghsa",
-      "count": 411723
+      "count": 453993
     },
     {
       "source": "exploitdb",
-      "count": 347621
+      "count": 351081
     },
     {
       "source": "misp_galaxy",
-      "count": 221047
+      "count": 227919
     },
     {
       "source": "nuclei",
-      "count": 101442
+      "count": 112113
     },
     {
       "source": "attack",
-      "count": 52199
+      "count": 53777
     },
     {
       "source": "sigma",
@@ -50,7 +50,7 @@
     },
     {
       "source": "kev",
-      "count": 18738
+      "count": 20503
     },
     {
       "source": "cwe",
@@ -58,11 +58,11 @@
     },
     {
       "source": "loldrivers",
-      "count": 12696
+      "count": 12998
     },
     {
       "source": "atomic",
-      "count": 11442
+      "count": 11874
     },
     {
       "source": "d3fend",
@@ -74,7 +74,7 @@
     },
     {
       "source": "euvd",
-      "count": 5163
+      "count": 5706
     },
     {
       "source": "nist_800_53",
@@ -82,7 +82,7 @@
     },
     {
       "source": "lolbas",
-      "count": 3768
+      "count": 3941
     },
     {
       "source": "car",
@@ -98,277 +98,283 @@
     },
     {
       "source": "f3",
-      "count": 1053
+      "count": 1320
     }
   ],
   "topPredicates": [
     {
       "predicate": "affects-package",
-      "count": 3577321
+      "count": 5026624
     },
     {
       "predicate": "rdf:type",
-      "count": 3123309
-    },
-    {
-      "predicate": "product",
-      "count": 2337709
+      "count": 3412064
     },
     {
       "predicate": "vendor",
-      "count": 2337691
+      "count": 2552114
     },
     {
-      "predicate": "title",
-      "count": 1738908
-    },
-    {
-      "predicate": "modified",
-      "count": 1738746
-    },
-    {
-      "predicate": "created",
-      "count": 1738743
-    },
-    {
-      "predicate": "part",
-      "count": 1735504
-    },
-    {
-      "predicate": "version",
-      "count": 1735502
-    },
-    {
-      "predicate": "date-published",
-      "count": 1223542
+      "predicate": "product",
+      "count": 2552091
     },
     {
       "predicate": "fixed-in",
-      "count": 1120482
+      "count": 1806225
+    },
+    {
+      "predicate": "title",
+      "count": 1802988
+    },
+    {
+      "predicate": "modified",
+      "count": 1802902
+    },
+    {
+      "predicate": "created",
+      "count": 1802899
+    },
+    {
+      "predicate": "part",
+      "count": 1799584
+    },
+    {
+      "predicate": "version",
+      "count": 1799582
+    },
+    {
+      "predicate": "date-published",
+      "count": 1444423
     },
     {
       "predicate": "ecosystem",
-      "count": 973959
+      "count": 1248409
     },
     {
       "predicate": "date-modified",
-      "count": 620122
-    },
-    {
-      "predicate": "state",
-      "count": 554645
-    },
-    {
-      "predicate": "assigner",
-      "count": 554645
+      "count": 714950
     },
     {
       "predicate": "date-updated",
-      "count": 554645
+      "count": 680495
+    },
+    {
+      "predicate": "state",
+      "count": 680495
+    },
+    {
+      "predicate": "assigner",
+      "count": 680495
     },
     {
       "predicate": "description",
-      "count": 459009
+      "count": 517392
     },
     {
       "predicate": "summary",
-      "count": 451995
-    },
-    {
-      "predicate": "epss-percentile",
-      "count": 372324
-    },
-    {
-      "predicate": "epss-score",
-      "count": 372324
+      "count": 506779
     },
     {
       "predicate": "cvss-vector",
-      "count": 354365
+      "count": 447206
+    },
+    {
+      "predicate": "epss-score",
+      "count": 435181
+    },
+    {
+      "predicate": "epss-percentile",
+      "count": 435181
     },
     {
       "predicate": "related-weakness",
-      "count": 303740
+      "count": 398059
     },
     {
       "predicate": "platform",
-      "count": 231572
+      "count": 305620
     },
     {
       "predicate": "cvss-base-score",
-      "count": 205151
+      "count": 272871
     },
     {
       "predicate": "cvss-severity",
-      "count": 199298
+      "count": 266308
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "Platform",
-      "count": 1837515
+      "count": 1902896
     },
     {
       "entity": "application",
-      "count": 1531031
-    },
-    {
-      "entity": "OSVulnerability",
-      "count": 584608
-    },
-    {
-      "entity": "PUBLISHED",
-      "count": 554645
+      "count": 1592426
     },
     {
       "entity": "Vulnerability",
-      "count": 554645
+      "count": 680495
+    },
+    {
+      "entity": "PUBLISHED",
+      "count": 680495
+    },
+    {
+      "entity": "OSVulnerability",
+      "count": 676073
     },
     {
       "entity": "npm",
-      "count": 230068
-    },
-    {
-      "entity": "2025-11-11",
-      "count": 155010
+      "count": 236033
     },
     {
       "entity": "Linux",
-      "count": 149033
-    },
-    {
-      "entity": "operating_system",
-      "count": 142006
-    },
-    {
-      "entity": "mitre",
-      "count": 137159
+      "count": 197891
     },
     {
       "entity": "Microsoft",
-      "count": 120149
+      "count": 165581
     },
     {
       "entity": "partial",
-      "count": 119520
+      "count": 160191
+    },
+    {
+      "entity": "2025-11-11",
+      "count": 155000
     },
     {
       "entity": "MEDIUM",
-      "count": 111975
+      "count": 146694
+    },
+    {
+      "entity": "operating_system",
+      "count": 144383
+    },
+    {
+      "entity": "mitre",
+      "count": 139482
     },
     {
       "entity": "HIGH",
-      "count": 105344
+      "count": 136749
     },
     {
-      "entity": "2025-11-12",
-      "count": 94327
+      "entity": "x64-based Systems",
+      "count": 133279
     }
   ],
   "crossSourceLinks": [
     {
       "from": "cve",
       "to": "cwe",
-      "count": 173587,
+      "count": 230784,
       "predicate": "related-weakness"
     },
     {
       "from": "osv",
       "to": "cwe",
-      "count": 84566,
+      "count": 116416,
       "predicate": "related-weakness"
     },
     {
       "from": "vulnrichment",
       "to": "cpe",
-      "count": 82111,
+      "count": 82391,
       "predicate": "adp-affects-cpe"
     },
     {
       "from": "osv",
-      "to": "cve",
-      "count": 60583,
+      "to": "epss",
+      "count": 69360,
       "predicate": "related-cve"
     },
     {
       "from": "osv",
-      "to": "epss",
-      "count": 60583,
+      "to": "cve",
+      "count": 69354,
       "predicate": "related-cve"
-    },
-    {
-      "from": "ghsa",
-      "to": "cwe",
-      "count": 41520,
-      "predicate": "related-weakness"
     },
     {
       "from": "vulnrichment",
       "to": "cwe",
-      "count": 39096,
+      "count": 49198,
       "predicate": "adp-related-weakness"
     },
     {
       "from": "osv",
       "to": "vulnrichment",
-      "count": 38131,
+      "count": 48293,
       "predicate": "related-cve"
     },
     {
       "from": "ghsa",
-      "to": "cve",
-      "count": 30583,
-      "predicate": "related-cve"
-    },
-    {
-      "from": "ghsa",
-      "to": "epss",
-      "count": 30583,
-      "predicate": "related-cve"
-    },
-    {
-      "from": "exploitdb",
-      "to": "epss",
-      "count": 30415,
-      "predicate": "exploits-cve"
-    },
-    {
-      "from": "exploitdb",
-      "to": "cve",
-      "count": 30415,
-      "predicate": "exploits-cve"
+      "to": "cwe",
+      "count": 46182,
+      "predicate": "related-weakness"
     },
     {
       "from": "cve",
       "to": "cpe",
-      "count": 29861,
+      "count": 36169,
       "predicate": "affects-cpe"
+    },
+    {
+      "from": "exploitdb",
+      "to": "epss",
+      "count": 33779,
+      "predicate": "exploits-cve"
+    },
+    {
+      "from": "exploitdb",
+      "to": "cve",
+      "count": 33779,
+      "predicate": "exploits-cve"
+    },
+    {
+      "from": "ghsa",
+      "to": "epss",
+      "count": 33743,
+      "predicate": "related-cve"
+    },
+    {
+      "from": "ghsa",
+      "to": "cve",
+      "count": 33743,
+      "predicate": "related-cve"
     },
     {
       "from": "ghsa",
       "to": "osv",
-      "count": 24924,
+      "count": 28080,
+      "predicate": "related-cve"
+    },
+    {
+      "from": "ghsa",
+      "to": "vulnrichment",
+      "count": 22134,
       "predicate": "related-cve"
     },
     {
       "from": "attack",
       "to": "d3fend",
-      "count": 18885,
+      "count": 19616,
       "predicate": "uses"
-    },
-    {
-      "from": "ghsa",
-      "to": "vulnrichment",
-      "count": 18280,
-      "predicate": "related-cve"
     },
     {
       "from": "misp_galaxy",
       "to": "attack",
-      "count": 4404,
+      "count": 4446,
       "predicate": "related-attack-id"
     },
     {
+      "from": "exploitdb",
+      "to": "vulnrichment",
+      "count": 4443,
+      "predicate": "exploits-cve"
+    },
+    {
       "from": "nist_800_53",
       "to": "d3fend",
       "count": 4378,
@@ -395,14 +401,38 @@
     {
       "from": "atomic",
       "to": "attack",
-      "count": 1878,
+      "count": 1950,
       "predicate": "tests-technique"
     },
     {
       "from": "atomic",
       "to": "d3fend",
-      "count": 1878,
+      "count": 1950,
       "predicate": "tests-technique"
+    },
+    {
+      "from": "euvd",
+      "to": "cve",
+      "count": 1902,
+      "predicate": "related-cve"
+    },
+    {
+      "from": "euvd",
+      "to": "epss",
+      "count": 1902,
+      "predicate": "related-cve"
+    },
+    {
+      "from": "euvd",
+      "to": "vulnrichment",
+      "count": 1896,
+      "predicate": "related-cve"
+    },
+    {
+      "from": "euvd",
+      "to": "kev",
+      "count": 1867,
+      "predicate": "related-cve"
     },
     {
       "from": "misp_galaxy",
@@ -411,52 +441,28 @@
       "predicate": "related-attack-id"
     },
     {
-      "from": "exploitdb",
-      "to": "vulnrichment",
-      "count": 1724,
-      "predicate": "exploits-cve"
-    },
-    {
-      "from": "euvd",
-      "to": "cve",
-      "count": 1721,
-      "predicate": "related-cve"
-    },
-    {
-      "from": "euvd",
-      "to": "epss",
-      "count": 1721,
-      "predicate": "related-cve"
-    },
-    {
-      "from": "euvd",
-      "to": "vulnrichment",
-      "count": 1719,
-      "predicate": "related-cve"
-    },
-    {
-      "from": "euvd",
-      "to": "kev",
-      "count": 1709,
-      "predicate": "related-cve"
-    },
-    {
       "from": "kev",
       "to": "cwe",
-      "count": 1586,
+      "count": 1770,
       "predicate": "related-weakness"
     },
     {
       "from": "exploitdb",
       "to": "osv",
-      "count": 1345,
+      "count": 1699,
       "predicate": "exploits-cve"
     },
     {
       "from": "osv",
       "to": "nuclei",
-      "count": 1282,
+      "count": 1593,
       "predicate": "related-cve"
+    },
+    {
+      "from": "exploitdb",
+      "to": "nuclei",
+      "count": 1321,
+      "predicate": "exploits-cve"
     },
     {
       "from": "capec",
@@ -471,40 +477,40 @@
       "predicate": "related-attack-pattern"
     },
     {
-      "from": "exploitdb",
-      "to": "nuclei",
-      "count": 1117,
-      "predicate": "exploits-cve"
-    },
-    {
-      "from": "exploitdb",
-      "to": "kev",
-      "count": 793,
-      "predicate": "exploits-cve"
-    },
-    {
       "from": "ghsa",
       "to": "nuclei",
-      "count": 784,
+      "count": 963,
       "predicate": "related-cve"
     },
     {
       "from": "attack",
       "to": "f3",
-      "count": 740,
+      "count": 914,
       "predicate": "uses"
     },
     {
+      "from": "exploitdb",
+      "to": "kev",
+      "count": 842,
+      "predicate": "exploits-cve"
+    },
+    {
       "from": "loldrivers",
       "to": "attack",
-      "count": 686,
+      "count": 717,
       "predicate": "maps-to-technique"
     },
     {
       "from": "loldrivers",
       "to": "d3fend",
-      "count": 686,
+      "count": 717,
       "predicate": "maps-to-technique"
+    },
+    {
+      "from": "engage",
+      "to": "attack",
+      "count": 656,
+      "predicate": "vulnerability-of"
     },
     {
       "from": "engage",
@@ -513,10 +519,10 @@
       "predicate": "vulnerability-of"
     },
     {
-      "from": "engage",
-      "to": "attack",
-      "count": 656,
-      "predicate": "vulnerability-of"
+      "from": "euvd",
+      "to": "nuclei",
+      "count": 614,
+      "predicate": "related-cve"
     },
     {
       "from": "d3fend",
@@ -525,34 +531,28 @@
       "predicate": "child-of"
     },
     {
-      "from": "euvd",
-      "to": "nuclei",
-      "count": 493,
-      "predicate": "related-cve"
-    },
-    {
       "from": "lolbas",
-      "to": "attack",
-      "count": 484,
+      "to": "d3fend",
+      "count": 506,
       "predicate": "maps-to-technique"
     },
     {
       "from": "lolbas",
-      "to": "d3fend",
-      "count": 484,
+      "to": "attack",
+      "count": 506,
       "predicate": "maps-to-technique"
     },
     {
       "from": "osv",
       "to": "kev",
-      "count": 312,
+      "count": 371,
       "predicate": "related-cve"
     },
     {
-      "from": "capec",
-      "to": "d3fend",
-      "count": 272,
-      "predicate": "maps-to-technique"
+      "from": "euvd",
+      "to": "osv",
+      "count": 295,
+      "predicate": "related-cve"
     },
     {
       "from": "capec",
@@ -561,15 +561,15 @@
       "predicate": "maps-to-technique"
     },
     {
-      "from": "euvd",
-      "to": "osv",
-      "count": 242,
-      "predicate": "related-cve"
+      "from": "capec",
+      "to": "d3fend",
+      "count": 272,
+      "predicate": "maps-to-technique"
     },
     {
       "from": "nist_800_53",
       "to": "f3",
-      "count": 225,
+      "count": 214,
       "predicate": "mitigates-technique"
     },
     {
@@ -577,6 +577,12 @@
       "to": "attack",
       "count": 194,
       "predicate": "covers-tactic"
+    },
+    {
+      "from": "f3",
+      "to": "attack",
+      "count": 166,
+      "predicate": "belongs-to-tactic"
     },
     {
       "from": "car",
@@ -587,14 +593,8 @@
     {
       "from": "ghsa",
       "to": "kev",
-      "count": 133,
+      "count": 155,
       "predicate": "related-cve"
-    },
-    {
-      "from": "f3",
-      "to": "attack",
-      "count": 121,
-      "predicate": "belongs-to-tactic"
     },
     {
       "from": "atlas",
@@ -605,20 +605,20 @@
     {
       "from": "misp_galaxy",
       "to": "f3",
-      "count": 109,
+      "count": 107,
       "predicate": "related-attack-id"
-    },
-    {
-      "from": "sigma",
-      "to": "f3",
-      "count": 98,
-      "predicate": "detects-technique"
     },
     {
       "from": "atomic",
       "to": "f3",
-      "count": 90,
+      "count": 103,
       "predicate": "tests-technique"
+    },
+    {
+      "from": "sigma",
+      "to": "f3",
+      "count": 101,
+      "predicate": "detects-technique"
     },
     {
       "from": "d3fend",
@@ -635,13 +635,13 @@
     {
       "from": "d3fend",
       "to": "f3",
-      "count": 61,
+      "count": 58,
       "predicate": "child-of"
     },
     {
       "from": "engage",
       "to": "f3",
-      "count": 54,
+      "count": 55,
       "predicate": "vulnerability-of"
     },
     {
@@ -653,20 +653,26 @@
     {
       "from": "capec",
       "to": "f3",
-      "count": 22,
+      "count": 24,
       "predicate": "maps-to-technique"
     },
     {
       "from": "f3",
       "to": "d3fend",
-      "count": 17,
+      "count": 18,
       "predicate": "subtechnique-of"
     },
     {
       "from": "atlas",
       "to": "f3",
-      "count": 7,
+      "count": 6,
       "predicate": "related-attack-technique"
+    },
+    {
+      "from": "nuclei",
+      "to": "cwe",
+      "count": 3,
+      "predicate": "related-weakness"
     },
     {
       "from": "lolbas",
@@ -675,32 +681,32 @@
       "predicate": "maps-to-technique"
     },
     {
-      "from": "nuclei",
-      "to": "cwe",
+      "from": "loldrivers",
+      "to": "f3",
       "count": 1,
-      "predicate": "related-weakness"
+      "predicate": "maps-to-technique"
     }
   ],
-  "generatedAt": "2026-09-14T11:45:01Z",
+  "generatedAt": "2026-12-28T15:31:42Z",
   "sourceDetails": {
     "attack": {
-      "triples": 52199,
-      "entities": 3619,
+      "triples": 53777,
+      "entities": 3682,
       "predicates": 22
     },
     "attack/enterprise": {
-      "triples": 44035,
-      "entities": 2836,
+      "triples": 45092,
+      "entities": 2879,
       "predicates": 21
     },
     "attack/mobile": {
-      "triples": 5582,
-      "entities": 530,
+      "triples": 5673,
+      "entities": 534,
       "predicates": 19
     },
     "attack/ics": {
-      "triples": 4264,
-      "entities": 387,
+      "triples": 4791,
+      "entities": 413,
       "predicates": 20
     },
     "atlas": {
@@ -719,13 +725,13 @@
       "predicates": 13
     },
     "cpe": {
-      "triples": 14088016,
-      "entities": 1837497,
+      "triples": 14603254,
+      "entities": 1902876,
       "predicates": 9
     },
     "cve": {
-      "triples": 4278246,
-      "entities": 372478,
+      "triples": 5272733,
+      "entities": 435021,
       "predicates": 13
     },
     "cwe": {
@@ -744,23 +750,23 @@
       "predicates": 6
     },
     "epss": {
-      "triples": 744648,
-      "entities": 372324,
+      "triples": 870362,
+      "entities": 435181,
       "predicates": 2
     },
     "exploitdb": {
-      "triples": 347621,
-      "entities": 46688,
+      "triples": 351081,
+      "entities": 46710,
       "predicates": 8
     },
     "ghsa": {
-      "triples": 411723,
-      "entities": 35514,
+      "triples": 453993,
+      "entities": 38877,
       "predicates": 10
     },
     "kev": {
-      "triples": 18738,
-      "entities": 1709,
+      "triples": 20503,
+      "entities": 1867,
       "predicates": 11
     },
     "sigma": {
@@ -769,28 +775,28 @@
       "predicates": 11
     },
     "misp_galaxy": {
-      "triples": 221047,
-      "entities": 38532,
+      "triples": 227919,
+      "entities": 39563,
       "predicates": 19
     },
     "vulnrichment": {
-      "triples": 1758866,
-      "entities": 182167,
+      "triples": 2296364,
+      "entities": 245474,
       "predicates": 12
     },
     "lolbas": {
-      "triples": 3768,
-      "entities": 245,
+      "triples": 3941,
+      "entities": 256,
       "predicates": 9
     },
     "loldrivers": {
-      "triples": 12696,
-      "entities": 687,
+      "triples": 12998,
+      "entities": 720,
       "predicates": 9
     },
     "atomic": {
-      "triples": 11442,
-      "entities": 1878,
+      "triples": 11874,
+      "entities": 1950,
       "predicates": 6
     },
     "nist_800_53": {
@@ -799,18 +805,18 @@
       "predicates": 5
     },
     "nuclei": {
-      "triples": 101442,
-      "entities": 13111,
+      "triples": 112113,
+      "entities": 14318,
       "predicates": 9
     },
     "euvd": {
-      "triples": 5163,
-      "entities": 1721,
+      "triples": 5706,
+      "entities": 1902,
       "predicates": 3
     },
     "osv": {
-      "triples": 8174449,
-      "entities": 547423,
+      "triples": 11024161,
+      "entities": 632185,
       "predicates": 10
     }
   }

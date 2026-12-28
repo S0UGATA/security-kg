@@ -1,108 +1,108 @@
 {
-  "totalTriples": 3768,
-  "uniqueSubjects": 245,
-  "uniqueObjects": 1506,
+  "totalTriples": 3941,
+  "uniqueSubjects": 256,
+  "uniqueObjects": 1581,
   "uniquePredicates": 9,
   "bySource": [
     {
       "source": "lolbas",
-      "count": 3768
+      "count": 3941
     }
   ],
   "topPredicates": [
     {
       "predicate": "full-path",
-      "count": 613
-    },
-    {
-      "predicate": "privileges",
-      "count": 484
-    },
-    {
-      "predicate": "platform",
-      "count": 484
-    },
-    {
-      "predicate": "usecase",
-      "count": 484
-    },
-    {
-      "predicate": "maps-to-technique",
-      "count": 484
+      "count": 643
     },
     {
       "predicate": "category",
-      "count": 484
+      "count": 506
+    },
+    {
+      "predicate": "platform",
+      "count": 506
+    },
+    {
+      "predicate": "usecase",
+      "count": 506
+    },
+    {
+      "predicate": "maps-to-technique",
+      "count": 506
+    },
+    {
+      "predicate": "privileges",
+      "count": 506
     },
     {
       "predicate": "name",
-      "count": 245
+      "count": 256
     },
     {
       "predicate": "rdf:type",
-      "count": 245
+      "count": 256
     },
     {
       "predicate": "description",
-      "count": 245
+      "count": 256
     }
   ],
   "topConnectedEntities": [
     {
       "entity": "User",
-      "count": 420
+      "count": 442
     },
     {
       "entity": "Execute",
-      "count": 262
+      "count": 281
     },
     {
       "entity": "LOLBinary",
-      "count": 245
+      "count": 256
+    },
+    {
+      "entity": "Windows 10, Windows 11",
+      "count": 123
     },
     {
       "entity": "Windows vista, Windows 7, Windows 8, Windows 8.1, Windows 10, Windows 11",
       "count": 116
     },
     {
-      "entity": "Windows 10, Windows 11",
-      "count": 115
-    },
-    {
       "entity": "T1218",
-      "count": 92
+      "count": 95
     },
     {
       "entity": "Windows",
-      "count": 78
+      "count": 81
     },
     {
       "entity": "T1105",
-      "count": 71
+      "count": 72
     },
     {
       "entity": "Update.exe",
       "count": 70
     },
     {
-      "entity": "Download",
-      "count": 61
+      "entity": "T1127",
+      "count": 63
     },
     {
-      "entity": "T1127",
-      "count": 56
+      "entity": "Download",
+      "count": 62
     },
     {
       "entity": "AWL Bypass",
       "count": 50
     },
     {
-      "entity": "Administrator",
-      "count": 44
+      "entity": "T1202",
+      "count": 46
     },
     {
-      "entity": "T1202",
-      "count": 41
+      "entity": "Administrator",
+      "count": 44
     },
     {
       "entity": "Wmic.exe",
@@ -110,5 +110,5 @@
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:07Z"
+  "generatedAt": "2026-12-28T15:31:46Z"
 }
