@@ -1,82 +1,82 @@
 {
-  "totalTriples": 221047,
-  "uniqueSubjects": 38532,
-  "uniqueObjects": 77293,
+  "totalTriples": 227919,
+  "uniqueSubjects": 39563,
+  "uniqueObjects": 79724,
   "uniquePredicates": 19,
   "bySource": [
     {
       "source": "misp_galaxy",
-      "count": 221047
+      "count": 227919
     }
   ],
   "topPredicates": [
     {
-      "predicate": "uses",
-      "count": 35913
+      "predicate": "misp-related",
+      "count": 37836
     },
     {
-      "predicate": "misp-related",
-      "count": 35835
+      "predicate": "uses",
+      "count": 36666
     },
     {
       "predicate": "rdf:type",
-      "count": 34121
-    },
-    {
-      "predicate": "galaxy",
-      "count": 34121
+      "count": 35059
     },
     {
       "predicate": "name",
-      "count": 34121
+      "count": 35059
+    },
+    {
+      "predicate": "galaxy",
+      "count": 35059
     },
     {
       "predicate": "description",
-      "count": 29712
+      "count": 30594
     },
     {
       "predicate": "synonym",
-      "count": 5291
+      "count": 5431
     },
     {
       "predicate": "related-attack-id",
-      "count": 5123
+      "count": 5165
     },
     {
       "predicate": "used-by",
-      "count": 2248
+      "count": 2287
     },
     {
       "predicate": "country",
-      "count": 1306
+      "count": 1334
     },
     {
       "predicate": "targets",
-      "count": 926
+      "count": 1032
     },
     {
       "predicate": "targets-country",
-      "count": 918
+      "count": 926
     },
     {
       "predicate": "subtechnique-of",
-      "count": 674
+      "count": 701
     },
     {
       "predicate": "targets-sector",
-      "count": 394
+      "count": 403
     },
     {
       "predicate": "attribution-confidence",
-      "count": 165
+      "count": 172
     },
     {
       "predicate": "cfr-suspected-state-sponsor",
-      "count": 101
+      "count": 108
     },
     {
       "predicate": "variant-of",
-      "count": 43
+      "count": 53
     },
     {
       "predicate": "attributed-to",
@@ -84,7 +84,7 @@
     },
     {
       "predicate": "similar-to",
-      "count": 8
+      "count": 7
     }
   ],
   "topConnectedEntities": [
@@ -97,28 +97,28 @@
       "count": 5219
     },
     {
-      "entity": "MalpediaEntry",
-      "count": 3683
-    },
-    {
       "entity": "malpedia",
       "count": 3683
     },
     {
-      "entity": "sigma-rules",
-      "count": 3144
+      "entity": "MalpediaEntry",
+      "count": 3683
     },
     {
       "entity": "SigmaRule",
-      "count": 3144
+      "count": 3164
+    },
+    {
+      "entity": "sigma-rules",
+      "count": 3164
     },
     {
       "entity": "ransomware",
-      "count": 2768
+      "count": 2872
     },
     {
       "entity": "Ransomware",
-      "count": 2583
+      "count": 2687
     },
     {
       "entity": "veris-framework",
@@ -129,11 +129,11 @@
       "count": 2207
     },
     {
-      "entity": "naics",
+      "entity": "Naics",
       "count": 2125
     },
     {
-      "entity": "Naics",
+      "entity": "naics",
       "count": 2125
     },
     {
@@ -150,5 +150,5 @@
     }
   ],
   "crossSourceLinks": [],
-  "generatedAt": "2026-09-14T11:45:07Z"
+  "generatedAt": "2026-12-28T15:31:46Z"
 }
